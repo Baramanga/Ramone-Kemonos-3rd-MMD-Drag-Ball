@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Hayaya-P - Beware of the Miku Miku Bacteria (ProjectDiva) | motion+camera:Durles/minmode/SEGA"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName HayayaP_MikuMikuBacteria_camera

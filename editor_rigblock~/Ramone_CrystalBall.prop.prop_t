@@ -1,0 +1,24 @@
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "Crystal Ball"
+end
+bool modelAdventureCameraAlphas false
+
+key modelMeshLOD0 Ramone_CrystalBall
+key modelMeshLOD1 Ramone_CrystalBall
+key modelMeshLOD2 Ramone_CrystalBall
+
+float modelScale 0.1
+
+floats modelLightStrength
+    0.8
+end
+Vector3s modelLightColor
+    (0.5, 0, 1)
+end
+floats modelLightSize
+    0.04
+end
+Vector3s modelLightOffset
+    (0.0, 0.0, 0.0)
+end

@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"IA - INTERGALACTIA | motion:1st PLACE | camera:RituPepper | asset:I_am_THEdragon | effect:RamoneKemono"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName IA_INTERGALACTIA_camera

@@ -1,0 +1,11 @@
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "Hexagonal Rock Pillar"
+end
+bool modelAdventureCameraAlphas false
+
+key modelMeshLOD0 Ramone_HexagonalPillar
+key modelMeshLOD1 Ramone_HexagonalPillar
+key modelMeshLOD2 Ramone_HexagonalPillar
+
+float modelScale 1

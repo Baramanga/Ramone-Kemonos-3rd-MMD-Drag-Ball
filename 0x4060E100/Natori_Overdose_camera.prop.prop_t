@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Natori - Overdose | motion:yulico_mmd | camera:_1upus_"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName Natori_Overdose_camera

@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Livetune-kz (Miku) - Hand in Hand (Magical Mirai 2015) | motion+camera:ikirui"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName MagicalMirai_Livetune-kz_Miku_HandinHand_camera

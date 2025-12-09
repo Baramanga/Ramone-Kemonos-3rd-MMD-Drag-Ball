@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Yoshida Yasei (Kasane Teto) - Override | motion:KAZUSA | camera:0110Ryuu0220"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName YoshidaYasei_Teto_Override_camera

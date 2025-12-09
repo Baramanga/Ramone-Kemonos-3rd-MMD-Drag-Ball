@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"DECO*27 - Rabbit Hole feat. Hatsune Miku | motion:Mobius-P | camera:yukineko_0815 | asset:I_am_THEdragon | effect:RamoneKemono | Stage Mesh:Ai_3D"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName DECO27_RabbitHole_camera

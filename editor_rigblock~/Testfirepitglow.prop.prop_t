@@ -1,0 +1,32 @@
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "ep1_tt_firepit_home_03.prop (NOT LOCALIZED)"
+end
+bool modelAdventureCameraAlphas false
+keys modelEffect
+	trg_fire_campfire2
+end
+transforms modelEffectTransforms
+	-offset (0, 0, 0.4) -scale 1.8 -rotateXYZ 0 -0 0
+	-offset (0, 0, 0) -scale 1 -rotateXYZ 0 -0 0
+end
+key modelMeshLOD0 ToolFirepit3!tt_firepit_home_03.rw4
+key modelMeshLOD1 ToolFirepit3!tt_firepit_home_03.rw4
+key modelMeshLOD2 ToolFirepit3!tt_firepit_home_03.rw4
+keys modelRuntimeEffect
+	trg_fire_campfire2
+end
+float modelScale 1.5
+
+floats modelLightStrength
+    10.0
+end
+Vector3s modelLightColor
+    (1, 1, 1)
+end
+floats modelLightSize
+    15.0
+end
+Vector3s modelLightOffset
+    (0.0, 0.0, 2)
+end

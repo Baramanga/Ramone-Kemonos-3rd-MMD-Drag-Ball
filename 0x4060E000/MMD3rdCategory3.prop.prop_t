@@ -1,0 +1,11 @@
+keys editorAnimInfo
+	Doriko_RomeoandCinderella_camera
+	DECO27_Hibana_camera
+	Aespa_Armageddon_camera
+	DECO27_Monitoring_camera
+	GILDE_Queencard_Camera
+	Eve_AsYouLikeIt_Camera
+	#Test_Dancerotate
+end
+key editorAnimPanelIcon rupaul_icon3
+int32 editorAnimPanelOrder 29

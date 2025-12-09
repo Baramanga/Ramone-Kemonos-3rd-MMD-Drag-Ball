@@ -1,0 +1,10 @@
+keys editorAnimInfo
+	YOASOBI_RaceIntoTheNight_camera
+	RedVelvet_BadBoy_camera
+	DECO27_NotADevil_camera
+	DECO27_RabbitHole_camera
+	HayayaP_MikuMikuBacteria_camera
+	Jisoo_FLOWER_camera
+end
+key editorAnimPanelIcon rupaul_icon3
+int32 editorAnimPanelOrder 27

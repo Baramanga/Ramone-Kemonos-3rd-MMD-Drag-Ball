@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"DECO*27 - Hibana feat. Hatsune Miku | motion:MASA2Get2 | fingers:supaniel01 | facial:none_ta0 | camera:10million"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName DECO27_Hibana_camera

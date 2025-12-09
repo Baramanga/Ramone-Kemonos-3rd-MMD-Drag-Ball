@@ -1,0 +1,220 @@
+#<anim AOA_Miniskirt_camera "AOA Miniskirt camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "AOA_Miniskirt_camera"
+	end
+end
+
+setf Cinemaaltcam 0.9
+anim Ayase_Cinema_camera "Ayase Cinema camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1-$Cinemaaltcam
+		animation "Ayase_Cinema_camera"
+	end
+	
+	choice -probability $Cinemaaltcam
+		animation "Ayase_Cinema_camera_alternate"
+	end
+end
+#>
+setf withcam 1
+anim Test_Dancerotate "Test Dancerotate"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		#animation "Test_Dancerotate"
+		animation "Test_Dancerotate"
+	end
+end
+
+anim YOASOBI_RaceIntoTheNight_camera "YOASOBI RaceIntoTheNight camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "YOASOBI_RaceIntoTheNight_camera"
+	end
+end
+
+anim RedVelvet_BadBoy_camera "RedVelvet BadBoy camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "RedVelvet_BadBoy_camera"
+	end
+end
+
+anim DECO27_NotADevil_camera "DECO27 NotADevil camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "DECO27_NotADevil_camera"
+	end
+end
+
+anim DECO27_RabbitHole_camera "DECO27 RabbitHole camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "DECO27_RabbitHole_camera"
+	end
+end
+
+anim HayayaP_MikuMikuBacteria_camera "HayayaP MikuMikuBacteria camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "HayayaP_MikuMikuBacteria_camera"
+	end
+end
+
+anim Jisoo_FLOWER_camera "Jisoo FLOWER camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Jisoo_FLOWER_camera"
+	end
+end
+
+anim IA_HIGHER_camera "IA HIGHER camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "IA_HIGHER_camera"
+	end
+end
+
+anim YoshidaYasei_Teto_Override_camera "YoshidaYasei Teto Override camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "YoshidaYasei_Teto_Override_camera"
+	end
+end
+
+anim MagicalMirai_Livetune-kz_Miku_HandinHand_camera "MagicalMirai Livetune-kz Miku HandinHand camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "MagicalMirai_Livetune-kz_Miku_HandinHand_camera"
+	end
+end
+
+anim IA_INTERGALACTIA_camera "IA INTERGALACTIA camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "IA_INTERGALACTIA_camera"
+	end
+end
+
+anim Suisei_tsumiki_Bibbidiba_Camera "Suisei tsumiki Bibbidiba Camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Suisei_tsumiki_Bibbidiba_Camera"
+	end
+end
+
+anim Natori_Overdose_camera "Natori Overdose camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Natori_Overdose_camera"
+	end
+end
+
+anim Doriko_RomeoandCinderella_camera "Doriko RomeoandCinderella camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Doriko_RomeoandCinderella_camera"
+	end
+end
+
+anim DECO27_Hibana_camera "DECO27 Hibana camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "DECO27_Hibana_camera"
+	end
+end
+
+anim Aespa_Armageddon_camera "Aespa Armageddon camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Aespa_Armageddon_camera"
+	end
+end
+
+anim DECO27_Monitoring_camera "DECO27 Monitoring camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "DECO27_Monitoring_camera"
+	end
+end
+
+anim GILDE_Queencard_Camera "GILDE Queencard Camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability (1-$withcam)
+		animation "GILDE_Queencard_Main"
+	end
+	
+	choice -probability $withcam
+		animation "GILDE_Queencard_Camera"
+	end
+end
+
+anim Eve_AsYouLikeIt_Camera "Eve AsYouLikeIt Camera"
+	endMode 0
+	allowLocomotion false
+	priorityOverride 0
+
+	choice -probability 1
+		animation "Eve_AsYouLikeIt_Camera"
+	end
+end

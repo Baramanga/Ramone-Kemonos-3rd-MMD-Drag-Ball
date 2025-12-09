@@ -1,0 +1,11 @@
+keys editorAnimInfo
+	IA_HIGHER_camera
+	IA_INTERGALACTIA_camera
+	YoshidaYasei_Teto_Override_camera
+	MagicalMirai_Livetune-kz_Miku_HandinHand_camera
+	Suisei_tsumiki_Bibbidiba_Camera
+	Natori_Overdose_camera
+	
+end
+key editorAnimPanelIcon rupaul_icon3
+int32 editorAnimPanelOrder 28

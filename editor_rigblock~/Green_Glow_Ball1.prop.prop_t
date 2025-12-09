@@ -1,0 +1,25 @@
+
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "Red Ball Glow"
+end
+bool modelAdventureCameraAlphas false
+
+key modelMeshLOD0 gas_giant_a
+key modelMeshLOD1 gas_giant_a
+key modelMeshLOD2 gas_giant_a
+
+float modelScale 0.1
+
+floats modelLightStrength
+    1
+end
+Vector3s modelLightColor
+    (0, 1, 0)
+end
+floats modelLightSize
+    1
+end
+Vector3s modelLightOffset
+    (0.0, 0.0, 0.0)
+end

@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Doriko - Romeo and Cinderella feat. Hatsune Miku | motion:Flyingspirits-P/SEGA | camera/facial:xinyue_er"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName Doriko_RomeoandCinderella_camera

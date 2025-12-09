@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"DECO*27 - (Not) A Devil feat. Hatsune Miku | motion+camera:Nikisa San"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName DECO27_NotADevil_camera

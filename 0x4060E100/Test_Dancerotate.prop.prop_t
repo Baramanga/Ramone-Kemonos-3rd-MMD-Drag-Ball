@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Test Dance"
+end
+#key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName Test_Dancerotate

@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Red Velvet - Bad Boy | motion:muramasaaniki | eye:MOVA | mouth:muramasaaniki | camera:Ckooki18"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName RedVelvet_BadBoy_camera

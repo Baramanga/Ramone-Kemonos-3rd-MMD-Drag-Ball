@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"Eve - As You Like It | motion/camera:boluodesu"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName Eve_AsYouLikeIt_Camera

@@ -1,0 +1,6 @@
+key parent 0x4060E100!RamoneButton3
+texts animButtonTooltip
+	"YOASOBI - Race Into The Night | motion:KAZUSA | camera:eichan2222"
+end
+key editorPlayAnimButtonIcon legkick_icon3
+key editorPlayAnimName YOASOBI_RaceIntoTheNight_camera

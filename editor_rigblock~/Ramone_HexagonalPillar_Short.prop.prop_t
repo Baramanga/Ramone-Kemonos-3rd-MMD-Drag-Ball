@@ -1,0 +1,11 @@
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "Hexagonal Rock Short"
+end
+bool modelAdventureCameraAlphas false
+
+key modelMeshLOD0 Ramone_HexagonalPillar_Short
+key modelMeshLOD1 Ramone_HexagonalPillar_Short
+key modelMeshLOD2 Ramone_HexagonalPillar_Short
+
+float modelScale 1

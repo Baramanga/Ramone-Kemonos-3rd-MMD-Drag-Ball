@@ -1,0 +1,11 @@
+key parent CivicObjects!EP1_StaticObjectTemplate.prop
+texts blockName
+	(0x47103B46!0xea2585b6) "Cloud Tree 3"
+end
+bool modelAdventureCameraAlphas false
+
+key modelMeshLOD0 Ramone_CloudTree3
+key modelMeshLOD1 Ramone_CloudTree3
+key modelMeshLOD2 Ramone_CloudTree3
+
+float modelScale 1

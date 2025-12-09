@@ -1,0 +1,22 @@
+#key parent CivicObjects!EP1_StaticObjectTemplate.prop
+#key parent CivicObjects!CivicObjectTemplate.prop
+key parent AssetBrowserFilter!FixedObjectTemplate.prop
+
+texts blockName
+	(0x47103B46!0xea2585b6) "volume light"
+end
+bool modelAdventureCameraAlphas true#false
+
+#bool modelBakeComplete true
+#float obstacleMaxDistToCanopyAlpha 100
+key obstacleAlphaModelID Ramone_Test_QUAD
+
+bboxs modelBoundingBox
+	(-1.496913, -2.13358, -0.177024) (1.496913, 3.2575531, 2.5589421)
+end
+
+key modelMeshLOD0 Ramone_Test_QUAD
+key modelMeshLOD1 Ramone_Test_QUAD
+key modelMeshLOD2 Ramone_Test_QUAD
+
+float modelScale 1
